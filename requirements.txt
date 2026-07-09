@@ -1,0 +1,73 @@
+# ===============================
+# LangChain Core
+# ===============================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# ===============================
+# Mistral AI
+# ===============================
+langchain-mistralai
+mistralai
+
+# ===============================
+# ReAct Agent / Agent Framework
+# ===============================
+langgraph
+
+# ===============================
+# Search Tool
+# ===============================
+tavily-python
+
+# ===============================
+# Web Scraping
+# ===============================
+beautifulsoup4
+requests
+lxml
+
+# ===============================
+# Async Support
+# ===============================
+httpx
+aiohttp
+
+# ===============================
+# Backend
+# ===============================
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+
+# ===============================
+# Validation
+# ===============================
+pydantic
+pydantic-settings
+
+# ===============================
+# Logging & Utilities
+# ===============================
+loguru
+rich
+orjson
+tenacity
+typing-extensions
+
+# ===============================
+# Optional
+# ===============================
+tiktoken
+faiss-cpu
+chromadb
+
+# ===============================
+# Development
+# ===============================
+pytest
+pytest-asyncio
+streamlit
